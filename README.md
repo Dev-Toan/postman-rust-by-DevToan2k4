@@ -21,7 +21,7 @@ Gặp lỗi hoặc muốn có thêm tính năng? [Gửi góp ý tại đây](#g�
 | RAM khi vừa mở | **50 MB** | 916–1.185 MB |
 | Số tiến trình | **1** | 5 |
 | Thời gian hiện cửa sổ | **khoảng 0,3 giây** | 1,7–2,2 giây |
-| Dung lượng trên đĩa | **@SIZE@ MB** | 548 MB |
+| Dung lượng trên đĩa | **27 MB** | 548 MB |
 
 Đây là số đo tham khảo: lúc đo, Postman mở sẵn nhiều tab hơn Rustman. Kết quả trên máy bạn có thể khác.
 
@@ -117,7 +117,7 @@ Get-FileHash .\rustman-by-devtoan.exe
 Dãy ở cột **Hash** phải trùng với dãy dưới đây (chữ hoa hay thường đều được):
 
 ```
-@HASH@
+b9314ffe8f867a843a54f127ac392a91c9b54b99ec28b0596fb1f17b89fdbd44
 ```
 
 Nếu khác, hãy xóa file đó và tải lại từ trang này.
