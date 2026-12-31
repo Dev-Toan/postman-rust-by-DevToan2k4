@@ -8,7 +8,7 @@ Viết bằng Rust, vẽ giao diện trực tiếp bằng card đồ họa, khô
 
 Không cần cài đặt, không cần quyền quản trị. Tải về, bấm đúp là dùng. Đang dùng Postman? [Mang collection sang](#chuyển-từ-postman-sang) chỉ mất một phút.
 
-Gặp lỗi hoặc muốn có thêm tính năng? [Gửi góp ý tại đây](#góp-ý-báo-lỗi-và-liên-hệ).
+Gặp lỗi hoặc muốn có thêm tính năng? [Gửi góp ý tại đây](https://devtoan2k4.vercel.app/toolhub#gop-y=rustman).
 
 ![Gửi request và xem kết quả JSON](images/gui-request.png)
 
@@ -124,9 +124,9 @@ Nếu khác, hãy xóa file đó và tải lại từ trang này.
 
 ## Góp ý, báo lỗi và liên hệ
 
-### [💬 Gửi góp ý / báo lỗi](https://github.com/Dev-Toan/postman-rust-by-DevToan2k4/issues/new)
+### [💬 Gửi góp ý / báo lỗi](https://devtoan2k4.vercel.app/toolhub#gop-y=rustman)
 
-Ghi bạn đã làm gì và thấy gì, kèm ảnh chụp màn hình nếu có (cần tài khoản GitHub). Nhớ che token và mật khẩu trong ảnh.
+Bấm vào là form hiện ra ngay, không cần tài khoản. Ghi tiêu đề, mô tả bạn đã làm gì và thấy gì, kèm ảnh chụp màn hình nếu có (nhớ che token và mật khẩu), rồi bấm **Gửi báo cáo**. Mọi góp ý được chuyển thẳng tới DevToan.
 
 Cần trao đổi trực tiếp: Zalo [0773332973](https://zalo.me/0773332973).
 
